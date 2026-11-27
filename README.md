@@ -18,7 +18,7 @@ fonts/          ← tipografía Lexend (local, sin Google Fonts)
 ## Publicar en el VPS
 Primera vez:
 ```bash
-sudo git clone https://github.com/USUARIO/contenedoresespinosa-web.git /var/www/contenedoresespinosa
+sudo git clone https://github.com/ezpinoza/contenedores-espinosa-web.git /var/www/contenedoresespinosa
 ```
 Cada actualización:
 ```bash
