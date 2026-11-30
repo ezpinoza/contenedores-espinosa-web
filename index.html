@@ -161,6 +161,12 @@ details.legal summary{cursor:pointer;color:#CFCBC8;font-weight:600;width:max-con
 details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px}
 
 
+/* volver arriba (solo movil) */
+.arriba{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--tinta);border:1px solid var(--linea);display:none;place-items:center;box-shadow:0 8px 22px -8px rgba(0,0,0,.45);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
+.arriba svg{width:20px;height:20px}
+.arriba.ver{opacity:1;transform:none;pointer-events:auto}
+@media (max-width:820px){.arriba{display:grid}}
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -358,6 +364,9 @@ details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px
   </div>
 </section>
 
-<script>document.getElementById('anio').textContent=new Date().getFullYear();</script>
+<a class="arriba" href="#inicio" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg></a>
+
+<script>document.getElementById('anio').textContent=new Date().getFullYear();
+(function(){var b=document.querySelector('.arriba');function f(){b.classList.toggle('ver',window.scrollY>600)}addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})})})();</script>
 </body>
 </html>
