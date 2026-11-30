@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contenedores Espinosa · Balerma (Almería)</title>
-<meta name="description" content="Contenedores Espinosa: alquiler de contenedores, recogida de residuos de obra y agrícolas y transporte en Balerma y el Poniente almeriense.">
-<meta name="theme-color" content="#E6007E">
+<meta name="description" content="Contenedores Espinosa: transporte de contenedores de residuos desde 1997. Servicio rápido, seguro y respetuoso con el medio ambiente, desde Balerma para toda la provincia de Almería.">
+<meta name="theme-color" content="#1C1B1A">
 <link rel="preload" href="fonts/lexend-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="img/favicon.png">
 <style>
@@ -16,13 +16,14 @@
 :root{
   --rosa:#E6007E;
   --rosa-osc:#B30062;
-  --rosa-claro:#FDE8F2;
-  --tinta:#1E1A1D;
-  --texto:#3E383C;
-  --suave:#7A7177;
+  --tinta:#1C1B1A;
+  --tinta-2:#2E2C2A;
+  --texto:#3D3B39;
+  --suave:#6F6B68;
   --fondo:#FFFFFF;
-  --fondo-alt:#F7F4F6;
-  --linea:#EBE4E8;
+  --fondo-alt:#F5F5F4;
+  --gris-claro:#ECEBE9;
+  --linea:#E7E5E4;
   --r:14px;
   --max:1160px;
 }
@@ -41,9 +42,7 @@ h1,h2,h3{color:var(--tinta);line-height:1.12;margin:0;font-weight:700;letter-spa
 .btn-rosa{background:var(--rosa);color:#fff;box-shadow:0 8px 22px -10px rgba(230,0,126,.7)}
 .btn-rosa:hover{background:var(--rosa-osc);transform:translateY(-1px)}
 .btn-borde{background:#fff;color:var(--tinta);border:1.5px solid var(--linea)}
-.btn-borde:hover{border-color:var(--rosa);color:var(--rosa)}
-.btn-blanco{background:#fff;color:var(--rosa)}
-.btn-blanco:hover{transform:translateY(-1px)}
+.btn-borde:hover{border-color:var(--tinta)}
 
 /* ---------- cabecera ---------- */
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--linea)}
@@ -51,7 +50,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdro
 .nav .logo img{height:64px;width:auto}
 .nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:600}
 .nav ul a{text-decoration:none;color:var(--texto)}
-.nav ul a:hover{color:var(--rosa)}
+.nav ul a:hover{color:var(--tinta)}
 .nav .btn{padding:10px 18px;font-size:15px}
 @media (max-width:820px){.nav ul{display:none}}
 @media (max-width:600px){.nav{height:70px}.nav .logo img{height:50px}.nav .btn .txt{display:none}.nav .btn{padding:11px}}
@@ -59,21 +58,20 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdro
 /* ---------- hero ---------- */
 .hero{padding:64px 0 72px;position:relative;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
-.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--rosa);margin-bottom:20px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);margin-bottom:20px}
 .barras{display:inline-flex;gap:3px;align-items:stretch;height:14px}
 .barras i{display:block;width:3px;background:var(--rosa)}
 .barras i:last-child{width:12px}
-.hero h1{font-size:clamp(38px,5.4vw,64px)}
-.hero h1 em{font-style:normal;color:var(--rosa)}
-.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--suave);margin:22px 0 32px;max-width:34ch}
+.hero h1{font-size:clamp(36px,4.8vw,58px)}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--suave);margin:22px 0 32px;max-width:40ch}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .hero-foto{position:relative}
 .hero-foto img{aspect-ratio:4/3.4;height:auto;border-radius:22px;width:100%;object-fit:cover;object-position:40% 50%}
-.hero-foto::before{content:"";position:absolute;right:-22px;top:-22px;width:58%;height:62%;background:var(--rosa);border-radius:22px;z-index:-1}
+.hero-foto::before{content:"";position:absolute;right:-22px;top:-22px;width:58%;height:62%;background:var(--gris-claro);border-radius:22px;z-index:-1}
 .sello{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px -18px rgba(30,26,29,.35);display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.3}
 .sello b{display:block;color:var(--tinta);font-size:15px}
-.sello .punto{width:38px;height:38px;border-radius:50%;background:var(--rosa-claro);display:grid;place-items:center;flex:none}
-.sello .punto svg{width:18px;height:18px;color:var(--rosa)}
+.sello .punto{width:38px;height:38px;border-radius:50%;background:var(--fondo-alt);display:grid;place-items:center;flex:none}
+.sello .punto svg{width:18px;height:18px;color:var(--tinta)}
 @media (max-width:900px){
   .hero{padding:36px 0 56px}
   .hero-grid{grid-template-columns:1fr;gap:40px}
@@ -84,12 +82,12 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdro
 @media (max-width:600px){.ctas .btn{flex:1 1 100%;justify-content:center}}
 
 /* ---------- franja ---------- */
-.franja{background:var(--rosa);color:#fff}
+.franja{background:var(--tinta);color:#fff}
 .franja .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
-.franja div.item{padding:26px 20px;display:flex;align-items:center;gap:14px;font-weight:600;font-size:15px;line-height:1.3;border-left:1px solid rgba(255,255,255,.22)}
+.franja div.item{padding:26px 20px;display:flex;align-items:center;gap:14px;font-weight:600;font-size:15px;line-height:1.3;border-left:1px solid rgba(255,255,255,.12)}
 .franja div.item:first-child{border-left:0}
 .franja svg{width:28px;height:28px;flex:none;opacity:.95}
-@media (max-width:900px){.franja .wrap{grid-template-columns:1fr 1fr}.franja div.item:nth-child(3){border-left:0}.franja div.item:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}}
+@media (max-width:900px){.franja .wrap{grid-template-columns:1fr 1fr}.franja div.item:nth-child(3){border-left:0}.franja div.item:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}}
 @media (max-width:480px){.franja div.item{padding:20px 12px;font-size:14px;gap:10px}.franja svg{width:22px;height:22px}}
 
 /* ---------- secciones ---------- */
@@ -100,62 +98,66 @@ section.alt{background:var(--fondo-alt)}
 .cab p{color:var(--suave);margin:14px 0 0;font-size:18px}
 @media (max-width:600px){section.bloque{padding:64px 0}.cab{margin-bottom:32px}}
 
+/* empresa */
+.empresa{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.empresa h2{font-size:clamp(30px,3.6vw,44px)}
+.empresa .anio{margin-top:28px;display:flex;align-items:center;gap:16px;padding-top:24px;border-top:1px solid var(--linea)}
+.empresa .anio b{font-size:56px;line-height:1;color:var(--tinta);letter-spacing:-.03em}
+.empresa .anio span{color:var(--suave);font-size:15px;line-height:1.35}
+.empresa .texto p{margin:0 0 18px}
+.empresa .texto p:last-child{margin-bottom:0}
+@media (max-width:900px){.empresa{grid-template-columns:1fr;gap:28px}}
+
 /* servicios */
 .servicios{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .serv{background:#fff;border:1px solid var(--linea);border-radius:var(--r);padding:30px 28px;transition:border-color .2s,transform .2s,box-shadow .2s}
-.serv:hover{border-color:var(--rosa);transform:translateY(-3px);box-shadow:0 18px 40px -26px rgba(230,0,126,.55)}
-.serv .ico{width:52px;height:52px;border-radius:14px;background:var(--rosa-claro);display:grid;place-items:center;margin-bottom:20px}
-.serv .ico svg{width:26px;height:26px;color:var(--rosa)}
+.serv:hover{border-color:#D6D3D1;transform:translateY(-3px);box-shadow:0 18px 40px -26px rgba(28,27,26,.35)}
+.serv .ico{width:52px;height:52px;border-radius:14px;background:var(--fondo-alt);display:grid;place-items:center;margin-bottom:20px}
+.serv .ico svg{width:26px;height:26px;color:var(--tinta)}
 .serv h3{font-size:20px;margin-bottom:8px}
 .serv p{margin:0;color:var(--suave);font-size:15.5px}
-.serv-cta{background:var(--rosa);border-color:var(--rosa);color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:center}
+.serv-cta{background:var(--tinta);border-color:var(--tinta);color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:center}
 .serv-cta h3{color:#fff}.serv-cta p{color:rgba(255,255,255,.85)}
 .serv-cta .mas{margin-top:18px;font-weight:600}
 .serv-cta{grid-column:span 2}
 @media (max-width:600px){.serv-cta{grid-column:auto}}
-.serv-cta:hover{background:var(--rosa-osc);border-color:var(--rosa-osc)}
+.serv-cta:hover{background:var(--tinta-2);border-color:var(--tinta-2)}
 @media (max-width:900px){.servicios{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.servicios{grid-template-columns:1fr}}
 
 /* galeria */
 .galeria{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
-.galeria img{border-radius:var(--r);width:100%;height:100%;object-fit:cover;background:var(--rosa-claro)}
+.galeria img{border-radius:var(--r);width:100%;height:100%;object-fit:cover;background:var(--fondo-alt)}
 .galeria .g-flota{grid-column:span 2;grid-row:span 2}
 .galeria .g-alto{grid-row:span 2}
 @media (max-width:900px){.galeria{grid-template-columns:1fr 1fr;grid-auto-rows:180px}}
 @media (max-width:480px){.galeria{grid-auto-rows:130px;gap:10px}}
 
-/* aviso web en construccion */
-.obras{background:var(--tinta);color:#fff;border-radius:22px;padding:44px 48px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
-.obras h2{color:#fff;font-size:clamp(24px,2.6vw,32px)}
-.obras p{margin:10px 0 0;color:#cfc6cc;max-width:52ch}
-@media (max-width:600px){.obras{padding:32px 24px}}
-
 /* contacto */
-.contacto{background:var(--tinta);color:#e9e3e7;padding:96px 0 0}
+.contacto{background:var(--tinta);color:#E7E5E4;padding:96px 0 0}
 .contacto .cab h2{color:#fff}
-.contacto .cab p{color:#b9afb5}
+.contacto .cab p{color:#A8A29E}
 .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .ccard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:6px}
-.ccard .et{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ff5fb0;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.ccard .et{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#A8A29E;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:8px}
 .ccard .et svg{width:16px;height:16px}
 .ccard .nombre{color:#fff;font-weight:600;font-size:18px}
 .ccard{min-width:0}
-.ccard a{text-decoration:none;color:#e9e3e7;overflow-wrap:anywhere;font-size:14.5px}
+.ccard a{text-decoration:none;color:#E7E5E4;overflow-wrap:anywhere;font-size:14.5px}
 .ccard a.grande{font-size:24px;color:#fff;font-weight:600;letter-spacing:-.01em}
-.ccard a:hover{color:#ff5fb0}
+.ccard a:hover{color:#fff;text-decoration:underline}
 .ccard .acc{margin-top:auto;padding-top:16px;display:flex;gap:10px;flex-wrap:wrap}
 .ccard .acc a{font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.08);display:inline-flex;align-items:center;gap:7px}
-.ccard .acc a:hover{background:var(--rosa);color:#fff}
+.ccard .acc a:hover{background:rgba(255,255,255,.18);color:#fff;text-decoration:none}
 .ccard .acc svg{width:15px;height:15px}
 @media (max-width:900px){.cgrid{grid-template-columns:1fr}}
 
-footer{margin-top:80px;border-top:1px solid rgba(255,255,255,.1);padding:36px 0 40px;font-size:13.5px;color:#9d9399}
+footer{margin-top:80px;border-top:1px solid rgba(255,255,255,.1);padding:36px 0 40px;font-size:13.5px;color:#A29E9A}
 .pie{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .pie img{height:72px;width:auto}
-.pie a{color:#c9c0c5}
+.pie a{color:#CFCBC8}
 details.legal{margin-top:24px}
-details.legal summary{cursor:pointer;color:#c9c0c5;font-weight:600;width:max-content}
+details.legal summary{cursor:pointer;color:#CFCBC8;font-weight:600;width:max-content}
 details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px}
 
 
@@ -168,13 +170,14 @@ details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px
   <div class="wrap nav">
     <a class="logo" href="#inicio" aria-label="Contenedores Espinosa, inicio"><img src="img/logo.png" alt="Contenedores Espinosa" width="450" height="263"></a>
     <ul>
+      <li><a href="#empresa">Empresa</a></li>
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="#galeria">Trabajos</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
-    <a class="btn btn-rosa" href="tel:+34657586618" aria-label="Llamar al 657 58 66 18">
+    <a class="btn btn-rosa" href="tel:+34606430351" aria-label="Llamar al 606 43 03 51">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-      <span class="txt">657 58 66 18</span>
+      <span class="txt">606 43 03 51</span>
     </a>
   </div>
 </header>
@@ -185,11 +188,11 @@ details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="kicker"><span class="barras"><i></i><i></i><i></i><i></i></span>Balerma · Poniente almeriense</div>
-      <h1>Contenedores para tu <em>obra</em>, tu <em>finca</em> y tus residuos</h1>
-      <p class="lead">Te llevamos el contenedor, lo retiramos cuando nos digas y gestionamos los residuos. Sin complicaciones.</p>
+      <div class="kicker"><span class="barras"><i></i><i></i><i></i><i></i></span>Balerma · Almería</div>
+      <h1>Transporte de contenedores de residuos desde 1997</h1>
+      <p class="lead">Servicio rápido, seguro y respetuoso con el medio ambiente, desde Balerma para toda la provincia de Almería.</p>
       <div class="ctas">
-        <a class="btn btn-rosa" href="tel:+34657586618">
+        <a class="btn btn-rosa" href="tel:+34606430351">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
           Llamar ahora
         </a>
@@ -203,7 +206,7 @@ details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px
       <img src="img/hero.webp" alt="Camión de Contenedores Espinosa con contenedor de gran capacidad" width="1195" height="896" fetchpriority="high">
       <div class="sello">
         <span class="punto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-6.2-8-12a8 8 0 0 1 16 0c0 5.8-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <span><b>Desde Balerma</b>a todo el Poniente</span>
+        <span><b>Desde Balerma</b>a toda la provincia</span>
       </div>
     </div>
   </div>
@@ -226,13 +229,28 @@ details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px
     </div>
     <div class="item">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-6.2-8-12a8 8 0 0 1 16 0c0 5.8-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg>
-      Poniente almeriense
+      Toda la provincia de Almería
     </div>
   </div>
 </div>
 
+<!-- ================= EMPRESA ================= -->
+<section class="bloque" id="empresa">
+  <div class="wrap empresa">
+    <div>
+      <h2>Quiénes somos</h2>
+      <div class="anio"><b>1997</b><span>Fundada en Balerma<br>(Almería)</span></div>
+    </div>
+    <div class="texto">
+      <p>Fundada en 1997 en Balerma (Almería), nuestra empresa se dedica al transporte y la gestión logística de contenedores de residuos. A lo largo de más de veinticinco años hemos consolidado una trayectoria basada en la fiabilidad, el cumplimiento normativo y la calidad del servicio.</p>
+      <p>Prestamos servicio a explotaciones agrícolas, empresas constructoras, industrias y otras organizaciones que requieren una solución eficiente para la retirada y el traslado de sus residuos. Nuestro servicio comprende el suministro del contenedor, su recogida planificada y la entrega de los residuos en instalaciones de tratamiento autorizadas.</p>
+      <p>Operamos conforme a la legislación vigente en materia de transporte y gestión de residuos, con un firme compromiso con la protección del medio ambiente y la seguridad en cada operación.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ================= SERVICIOS ================= -->
-<section class="bloque" id="servicios">
+<section class="bloque alt" id="servicios">
   <div class="wrap">
     <div class="cab">
       <h2>Qué hacemos</h2>
@@ -269,30 +287,17 @@ details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px
 </section>
 
 <!-- ================= GALERIA ================= -->
-<section class="bloque alt" id="galeria">
+<section class="bloque" id="galeria">
   <div class="wrap">
     <div class="cab">
       <h2>Nuestro trabajo</h2>
-      <p>Camiones, contenedores y equipo propio, trabajando cada día en la comarca.</p>
+      <p>Camiones, contenedores y equipo propio, trabajando cada día en la provincia.</p>
     </div>
     <div class="galeria">
       <img class="g-flota" src="img/flota.webp" alt="Flota de camiones de Contenedores Espinosa" width="1200" height="900" loading="lazy">
       <img class="g-alto" src="img/contenedor.webp" alt="Contenedor de obra rosa de Contenedores Espinosa en la calle" width="700" height="938" loading="lazy">
       <img src="img/frente.webp" alt="Dos camiones de Contenedores Espinosa de frente" width="1000" height="750" loading="lazy">
       <img src="img/planta.webp" alt="Camiones de Contenedores Espinosa trabajando en planta" width="1000" height="750" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<!-- ================= AVISO ================= -->
-<section class="bloque" style="padding-top:72px;padding-bottom:72px">
-  <div class="wrap">
-    <div class="obras">
-      <div>
-        <h2>Estamos estrenando web</h2>
-        <p>Muy pronto tendrás aquí toda la información. Mientras tanto, llámanos o escríbenos y te atendemos al momento.</p>
-      </div>
-      <a class="btn btn-blanco" href="#contacto">Ver contacto</a>
     </div>
   </div>
 </section>
@@ -308,12 +313,10 @@ details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px
     </div>
     <div class="cgrid">
       <div class="ccard">
-        <span class="et"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Pedidos y presupuestos</span>
+        <span class="et"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Pedidos y presupuestos</span>
         <span class="nombre">Alejandra Espinosa</span>
-        <a class="grande" href="tel:+34657586618">657 58 66 18</a>
         <a href="mailto:alejandra@contenedoresespinosa.com">alejandra@contenedoresespinosa.com</a>
         <div class="acc">
-          <a href="tel:+34657586618"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Llamar</a>
           <a href="mailto:alejandra@contenedoresespinosa.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Email</a>
         </div>
       </div>
@@ -346,7 +349,7 @@ details.legal div{margin-top:12px;max-width:820px;line-height:1.6;font-size:13px
       <details class="legal">
         <summary>Aviso legal y privacidad</summary>
         <div>
-          <p><strong>Titular del sitio web:</strong> Contenedores Juan Espinosa S.L., con CIF B04269031 y domicilio en Calle La Loma, 11, 04712 Balerma (Almería). Correo electrónico: <a href="mailto:info@contenedoresespinosa.com">info@contenedoresespinosa.com</a>. Teléfono: 657 58 66 18.</p>
+          <p><strong>Titular del sitio web:</strong> Contenedores Juan Espinosa S.L., con CIF B04269031 y domicilio en Calle La Loma, 11, 04712 Balerma (Almería). Correo electrónico: <a href="mailto:info@contenedoresespinosa.com">info@contenedoresespinosa.com</a>. Teléfono: 606 43 03 51.</p>
           <p><strong>Protección de datos.</strong> Los datos personales que nos facilite al contactar por teléfono o correo electrónico serán tratados por Contenedores Juan Espinosa S.L. con la única finalidad de atender su solicitud y, en su caso, gestionar la relación comercial. Se conservarán mientras exista un interés mutuo y no se cederán a terceros salvo obligación legal. Puede ejercer sus derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición escribiendo a la dirección postal o al correo indicados, así como presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD).</p>
           <p><strong>Cookies.</strong> Este sitio web no utiliza cookies propias ni de terceros.</p>
         </div>
